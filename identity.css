@@ -45,3 +45,134 @@ footer,.footer,.services-footer{
   .brand-logo,.site-header .brand img,.services-logo img{height:42px !important;max-width:230px;}
   .footer-logo-img,.services-footer-logo img{width:180px !important;}
 }
+
+/* ===== Readability + palette plates fix (18 Dec 2026) =====
+   Palette only: navy #0A2540, white, slate #5A6573, tint #EDF1F5,
+   gold #B8893B accent (light gold #D8C08D for text on navy).
+   WhatsApp green kept only on the WhatsApp button. */
+body{font-size:16px;line-height:1.65;color:#F2F5F9;}
+main p,main li{font-size:16px;line-height:1.65;}
+/* Headings on navy */
+.hero h1,.hero h2,.hero-text h1,.hero-text h2,.expertise-text h2,.cta-text h2,
+.why-us h2,.page-title,.services-hero-content h1,.services-container>h2,
+.audit-hero-content h1,.tax-hero-content h1,.finance-hero-content h1,
+.service-hero h1,.consultation-intro h1{color:#FFFFFF !important;}
+/* Body copy on navy — near-white, full size */
+.hero p,.hero-text p,.expertise-text p,.cta-text p,.why-us p,
+.services-hero-content p,.audit-content p,.tax-content p,.finance-content p,
+.service-content p,.intro-subtitle{color:#F2F5F9 !important;font-size:16px !important;line-height:1.65 !important;}
+.eyebrow,.service-line{color:#D8C08D !important;font-size:14px !important;}
+/* About: Who We Are / Our Mission plates — tint plate, navy text */
+.info-box{background:var(--sw-tint) !important;color:var(--sw-navy) !important;
+  padding:28px 30px;border-radius:12px;border-top:4px solid var(--sw-gold);}
+.info-box h2{color:var(--sw-navy) !important;font-size:26px;}
+.info-box p{color:#24344D !important;font-size:16px !important;line-height:1.65 !important;}
+/* Home values plate — navy plate needs definition on navy page */
+.values{background:#102F52 !important;border:1px solid rgba(216,192,141,.45);}
+.values .value h3{color:#D8C08D !important;font-size:20px;}
+.values .value p{color:#F2F5F9 !important;font-size:16px !important;line-height:1.6 !important;}
+/* Services cards — tint plate, navy text (was navy-on-navy, 12px) */
+.service-card{background:var(--sw-tint) !important;border-top:4px solid var(--sw-gold);}
+.service-card-content h3{color:var(--sw-navy) !important;font-size:18px !important;line-height:1.4 !important;}
+.service-card-content p{color:#24344D !important;font-size:15px !important;line-height:1.6 !important;max-width:340px;}
+.learn-more{color:#8A6524 !important;font-size:15px !important;font-weight:700;}
+.learn-more:hover{color:var(--sw-navy) !important;opacity:1;}
+/* Contact cards — tint plate, navy text; icons all navy/gold (no orange/pink/teal) */
+.contact-card{background:var(--sw-tint) !important;color:var(--sw-navy) !important;
+  padding:22px;border-radius:12px;border-top:4px solid var(--sw-gold);align-items:flex-start;}
+.contact-details h3{color:var(--sw-navy) !important;font-size:17px !important;}
+.contact-details p,.contact-details .phone-number,.contact-details .email-address,
+.contact-details .location-text,.contact-details .faq-subtext{
+  color:#24344D !important;font-size:15px !important;line-height:1.55 !important;}
+.click-link{color:#8A6524 !important;font-size:15px !important;font-weight:700;}
+.icon-box,.blue-box,.orange-box,.pink-box,.teal-box{
+  background:var(--sw-navy) !important;color:#D8C08D !important;}
+/* Contact form plate — solid navy tint plate, clear labels/inputs */
+.form-wrapper{background:#102F52 !important;border:1px solid rgba(216,192,141,.45) !important;}
+.form-title{color:#FFFFFF !important;}
+.form-subheading{color:#F2F5F9 !important;font-size:15px !important;}
+.contact-form input,.contact-form textarea,.form-field input,.form-field select,.form-field textarea{
+  background:#FFFFFF !important;color:var(--sw-navy) !important;font-size:16px !important;padding:12px 14px;}
+.contact-form input::placeholder,.contact-form textarea::placeholder,
+.form-field input::placeholder,.form-field textarea::placeholder{color:var(--sw-slate) !important;}
+.submit-btn,.consultation-submit{background:var(--sw-gold) !important;color:var(--sw-navy) !important;
+  font-size:16px !important;font-weight:700;}
+.submit-btn:hover,.consultation-submit:hover{background:#FFFFFF !important;color:var(--sw-navy) !important;}
+/* Consultation plates — palette only, larger form text */
+.consultation-card{background:var(--sw-tint) !important;}
+.visual-overlay{background:linear-gradient(180deg,rgba(237,241,245,.88) 0%,rgba(237,241,245,.72) 55%,rgba(10,37,64,.25) 100%) !important;}
+.visual-content h2{color:var(--sw-navy) !important;}
+.visual-eyebrow{color:#8A6524 !important;font-size:13px !important;font-weight:700;}
+.visual-text{color:#24344D !important;font-size:16px !important;line-height:1.6 !important;}
+.mini-icon{background:var(--sw-navy) !important;color:#D8C08D !important;}
+.mini-contact strong{color:var(--sw-navy) !important;font-size:15px !important;}
+.mini-contact a{color:#24344D !important;font-size:14px !important;}
+.consultation-form-area{background:#FFFFFF !important;color:var(--sw-navy) !important;}
+.consultation-form-area h2{color:var(--sw-navy) !important;font-size:24px !important;font-weight:700;}
+.form-field label{color:var(--sw-navy) !important;font-size:14px !important;}
+.form-note{color:var(--sw-slate) !important;font-size:13px !important;}
+/* Nav / footer — readable sizes, palette text */
+.nav-links a,.services-nav-links a{font-size:16px !important;}
+.services-dropdown a{color:var(--sw-navy) !important;font-size:15px !important;}
+.footer-column h4,.services-footer-column h4{color:#D8C08D !important;font-size:14px !important;}
+.footer-column a,.footer-column ul li a,.services-footer-column a{
+  color:#E6EDF4 !important;font-size:14px !important;line-height:1.6 !important;opacity:1 !important;}
+.footer-column a:hover,.services-footer-column a:hover{color:#FFFFFF !important;}
+/* Hero overlays — navy only, no bright-blue gradient */
+.hero-overlay,.audit-hero-overlay,.tax-hero-overlay,.finance-hero-overlay,.services-hero-overlay{
+  background:linear-gradient(90deg,rgba(10,37,64,.96) 0%,rgba(10,37,64,.82) 45%,rgba(10,37,64,.35) 100%) !important;}
+/* Mobile: no tiny text */
+@media (max-width:768px){
+  main p,main li{font-size:16px !important;}
+  .service-card-content h3{font-size:17px !important;}
+  .service-card-content p{font-size:15px !important;}
+  .services-hero-content p,.hero p{font-size:16px !important;max-width:100%;}
+  .nav-links a,.services-nav-links a{font-size:14px !important;}
+  .footer-column a,.services-footer-column a{font-size:14px !important;}
+  .info-box,.contact-card{padding:22px;}
+}
+
+/* ===== Visual recheck fixes (18 Dec 2026) ===== */
+/* Font Awesome glyphs must keep their icon font (was blank navy boxes) */
+.fa-solid,.fa-regular,.fa-brands,.fab,.fas{font-family:"Font Awesome 6 Free","Font Awesome 6 Brands" !important;}
+.fab,.fa-brands{font-weight:400 !important;}
+.fa-solid,.fas{font-weight:900 !important;}
+.icon-box i,.mini-icon i{color:#D8C08D !important;font-size:20px;}
+@media (max-width:768px){
+  /* Header: logo centred, nav on its own row — no overlap */
+  .navbar,.services-navbar{height:auto !important;padding:10px 0 8px !important;}
+  .nav-container,.services-nav-container{flex-direction:column !important;align-items:center !important;gap:6px !important;height:auto !important;}
+  .logo,.services-logo{position:static !important;margin:0 auto !important;}
+  .nav-links,.services-nav-links{position:static !important;flex-wrap:wrap;justify-content:center;gap:4px 10px;margin:0 !important;padding:0 !important;}
+  /* Home hero: full-width text, nothing clipped */
+  .hero{height:auto !important;min-height:0 !important;padding:48px 0 56px !important;}
+  .hero-content{width:88% !important;max-width:88% !important;margin:0 auto !important;position:relative !important;left:auto !important;top:auto !important;transform:none !important;}
+  .hero h1{font-size:34px !important;line-height:1.2 !important;}
+  .hero p{max-width:100% !important;}
+  .primary-btn{display:inline-block;white-space:normal;text-align:center;}
+  /* Expertise/CTA stack: image full width below text */
+  .expertise,.cta{flex-direction:column !important;gap:24px !important;}
+  .expertise-text,.cta-text,.image-card,.cta-image{width:100% !important;max-width:100% !important;flex:none !important;}
+  .image-card img,.cta-image img{width:100% !important;height:auto !important;border-radius:12px;}
+  .values{margin:0 16px !important;padding:28px 20px !important;}
+  /* About hero: darker overlay so text reads over bright image */
+  body:has(.about-mission) .hero-overlay,body:has(.about-mission) .hero::before{
+    background:linear-gradient(90deg,rgba(10,37,64,.97) 0%,rgba(10,37,64,.88) 60%,rgba(10,37,64,.65) 100%) !important;}
+  .hero-text{width:88% !important;left:6% !important;}
+  /* Service detail heroes clear of header */
+  .audit-hero-content,.tax-hero-content,.finance-hero-content,.services-hero-content{padding-top:24px;}
+}
+@media (max-width:768px){
+  .expertise,.cta,.values{grid-template-columns:1fr !important;}
+  .nav-links a,.services-nav-links a{font-size:13px !important;}
+  .nav-separator{margin:0 2px !important;}
+  body:has(.about-mission) .hero-image img{filter:brightness(.5) !important;}
+  body:has(.about-mission) .hero-text{width:88% !important;left:6% !important;}
+}
+.icon-box,.mini-icon{display:flex !important;align-items:center;justify-content:center;}
+@media (max-width:768px){
+  .expertise-text,.expertise .image-card{grid-column:1 !important;grid-row:auto !important;}
+  .nav-separator{display:none !important;}
+  .nav-links,.services-nav-links{gap:2px 14px !important;}
+}
+@media (max-width:768px){.nav-links,.services-nav-links{flex-wrap:nowrap !important;white-space:nowrap;}}
