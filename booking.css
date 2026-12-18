@@ -15,9 +15,9 @@ html {
 
 body {
     margin: 0;
-    background: #01296E;
+    background: #0A2540;
     color: #ffffff;
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-family: 'Montserrat','Noto Kufi Arabic',Arial,sans-serif;
     line-height: 1.6;
     overflow-x: hidden;
 }
@@ -31,7 +31,7 @@ img {
    ========================================================= */
 .navbar {
     width: 100%;
-    background: linear-gradient(90deg, #18529e 0%, #062b68 50%, #031b47 100%);
+    background: linear-gradient(90deg, #0A2540 0%, #0A2540 50%, #0A2540 100%);
     padding: 15px 0;
     border-bottom: 1px solid rgba(255, 255, 255, 0.15);
     position: relative;
@@ -78,7 +78,7 @@ img {
 }
 
 .nav-links a:hover {
-    color: #6495ed;
+    color: #D8C08D;
 }
 
 /* =========================================================
@@ -89,7 +89,7 @@ img {
     width: 100%;
     height: 300px;
     overflow: hidden;
-    background: #01296E;
+    background: #0A2540;
 }
 
 .service-hero > img {
@@ -116,7 +116,7 @@ img {
     bottom: 28px;
     margin: 0;
     color: #ffffff;
-    font-family: Georgia, 'Times New Roman', serif;
+    font-family: 'Montserrat','Noto Kufi Arabic',Arial,sans-serif;
     font-size: 34px;
     line-height: 1.1;
     font-weight: 700;
@@ -136,7 +136,7 @@ img {
 .service-content p {
     margin: 0 0 28px;
     color: #ffffff;
-    font-family: Georgia, 'Times New Roman', serif;
+    font-family: 'Montserrat','Noto Kufi Arabic',Arial,sans-serif;
     font-size: 16px;
     line-height: 1.7;
 }
@@ -170,7 +170,7 @@ img {
    ========================================================= */
 .footer {
     width: 100%;
-    background: linear-gradient(90deg, #18529e 0%, #062b68 50%, #031b47 100%);
+    background: linear-gradient(90deg, #0A2540 0%, #0A2540 50%, #0A2540 100%);
     padding: 35px 0;
     border-top: 1px solid rgba(255, 255, 255, 0.15);
 }
@@ -215,7 +215,7 @@ img {
 }
 
 .footer-column ul li a {
-    color: #a0b3ce;
+    color: #C7D2DE;
     text-decoration: none;
     font-size: 11px;
     line-height: 1.4;
@@ -237,7 +237,7 @@ img {
 }
 
 .social-icons a:hover {
-    color: #6495ed;
+    color: #D8C08D;
 }
 
 /* =========================================================
@@ -476,10 +476,10 @@ img {
     padding: 13px 18px !important;
     margin: 0 !important;
 
-    color: #26364a !important;
+    color: #5A6573 !important;
     background: #ffffff !important;
 
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif !important;
+    font-family: 'Montserrat','Noto Kufi Arabic',Arial,sans-serif;
     font-size: 15px !important;
     font-weight: 500 !important;
 
@@ -488,8 +488,8 @@ img {
 }
 
 .services-dropdown a:hover {
-    background: #f2f5f9 !important;
-    color: #002454 !important;
+    background: #EDF1F5 !important;
+    color: #0A2540 !important;
 }
 
 /* SHOW DROPDOWN */
@@ -521,12 +521,12 @@ img {
 
 .nav-links .services-dropdown a,
 .nav-links .services-dropdown a:visited {
-    color: #26364a !important;
+    color: #5A6573 !important;
     background: #ffffff !important;
     text-decoration: none !important;
 }
 
 .nav-links .services-dropdown a:hover {
-    color: #002454 !important;
-    background: #f2f5f9 !important;
+    color: #0A2540 !important;
+    background: #EDF1F5 !important;
 }

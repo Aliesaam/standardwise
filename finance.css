@@ -8,9 +8,9 @@ html {
 
 body {
     margin: 0;
-    background: #01296E;
+    background: #0A2540;
     color: white;
-    font-family: Arial, Helvetica, sans-serif;
+    font-family: 'Montserrat','Noto Kufi Arabic',Arial,sans-serif;
 }
 
 .container {
@@ -26,7 +26,7 @@ body {
 .navbar {
     width: 100%;
     height: 70px;
-    background: #002454;
+    background: #0A2540;
     display: flex;
     align-items: center;
 }
@@ -103,7 +103,7 @@ body {
 .finance-hero-content h1 {
     margin: 0;
     color: white;
-    font-family: Georgia, "Times New Roman", serif;
+    font-family: 'Montserrat','Noto Kufi Arabic',Arial,sans-serif;
     font-size: 34px;
     line-height: 1.2;
     font-weight: 700;
@@ -115,7 +115,7 @@ body {
 
 .finance-content-section {
     width: 100%;
-    background: #01296E;
+    background: #0A2540;
     padding: 25px 0 70px;
 }
 
@@ -163,8 +163,8 @@ body {
     width: 100%;
     background: linear-gradient(
         to bottom,
-        #0a397d,
-        #7bb5e6
+        #0A2540,
+        #D8C08D
     );
     padding: 45px 0 35px;
 }
@@ -208,7 +208,7 @@ body {
     height: 25px;
     border-radius: 50%;
     background: white;
-    color: #01296E;
+    color: #0A2540;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -347,7 +347,7 @@ body {
 /* ===== StandardWise Shared Navbar/Footer ===== */
 
 .navbar {
-    background: linear-gradient(90deg, #18529e 0%, #062b68 50%, #031b47 100%) !important;
+    background: linear-gradient(90deg, #0A2540 0%, #0A2540 50%, #0A2540 100%) !important;
     padding: 15px 0 !important;
     border-bottom: 1px solid rgba(255, 255, 255, 0.15) !important;
     height: auto !important;
@@ -370,7 +370,7 @@ body {
 .navbar nav,
 .nav-links {
     color: #ffffff;
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif !important;
+    font-family: 'Montserrat','Noto Kufi Arabic',Arial,sans-serif;
     font-size: 16px !important;
     font-weight: 500;
 }
@@ -385,12 +385,12 @@ body {
 
 .navbar nav a:hover,
 .nav-links a:hover {
-    color: #6495ed !important;
+    color: #D8C08D !important;
 }
 
 /* Exact home-page footer styling */
 .footer {
-    background: linear-gradient(90deg, #18529e 0%, #062b68 50%, #031b47 100%) !important;
+    background: linear-gradient(90deg, #0A2540 0%, #0A2540 50%, #0A2540 100%) !important;
     padding: 35px 0 !important;
     border-top: 1px solid rgba(255, 255, 255, 0.15);
 }
@@ -417,7 +417,7 @@ body {
 }
 
 .footer-column h4 {
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif !important;
+    font-family: 'Montserrat','Noto Kufi Arabic',Arial,sans-serif;
     font-size: 11px !important;
     margin: 0 0 8px !important;
     color: #ffffff !important;
@@ -436,9 +436,9 @@ body {
 }
 
 .footer-column ul li a {
-    color: #a0b3ce !important;
+    color: #C7D2DE !important;
     text-decoration: none;
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif !important;
+    font-family: 'Montserrat','Noto Kufi Arabic',Arial,sans-serif;
     font-size: 11px !important;
 }
 
@@ -458,7 +458,7 @@ body {
 }
 
 .social-icons a:hover {
-    color: #6495ed !important;
+    color: #D8C08D !important;
 }
 
 @media (max-width: 768px) {
@@ -592,10 +592,10 @@ body {
     padding: 13px 18px !important;
     margin: 0 !important;
 
-    color: #26364a !important;
+    color: #5A6573 !important;
     background: #ffffff !important;
 
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif !important;
+    font-family: 'Montserrat','Noto Kufi Arabic',Arial,sans-serif;
     font-size: 15px !important;
     font-weight: 500 !important;
 
@@ -604,8 +604,8 @@ body {
 }
 
 .nav-links .services-dropdown a:hover {
-    color: #002454 !important;
-    background: #f2f5f9 !important;
+    color: #0A2540 !important;
+    background: #EDF1F5 !important;
 }
 
 
@@ -709,11 +709,11 @@ body {
 
     margin: 0 !important;
 
-    color: #26364a !important;
+    color: #5A6573 !important;
 
     background: #ffffff !important;
 
-    font-family: Arial, Helvetica, sans-serif !important;
+    font-family: 'Montserrat','Noto Kufi Arabic',Arial,sans-serif;
 
     font-size: 15px !important;
 
@@ -730,9 +730,9 @@ body {
 /* Hover */
 
 .services-dropdown a:hover {
-    color: #002454 !important;
+    color: #0A2540 !important;
 
-    background: #f2f5f9 !important;
+    background: #EDF1F5 !important;
 }
 
 
