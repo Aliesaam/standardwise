@@ -13,7 +13,7 @@ header,.navbar,.site-header,.services-header{
   background:var(--sw-navy) !important;background-image:none !important;
   border-bottom:2px solid var(--sw-gold);
 }
-.brand-logo,.site-header .brand img,.services-logo img{height:52px !important;width:auto !important;max-width:300px;object-fit:contain;}
+.brand-logo,.site-header .brand img,.services-logo img{height:auto !important;width:340px !important;max-width:42vw !important;object-fit:contain;}
 .nav-links a,.main-nav a,.services-nav a{color:var(--sw-white) !important;font-weight:600;}
 .nav-links a:hover,.main-nav a:hover,.services-nav a:hover{color:var(--sw-gold-light) !important;}
 .services-dropdown{background:var(--sw-white) !important;border-top:3px solid var(--sw-gold);}
@@ -34,7 +34,7 @@ footer,.footer,.services-footer{
   background:var(--sw-navy) !important;background-image:none !important;
   border-top:2px solid var(--sw-gold);
 }
-.footer-logo-img,.services-footer-logo img{width:210px !important;height:auto !important;max-width:100%;}
+.footer-logo-img,.services-footer-logo img{width:300px !important;height:auto !important;max-width:100%;}
 .footer-column h4,.services-footer-column h4{color:var(--sw-gold-light) !important;letter-spacing:.08em;}
 .footer-column a,.services-footer-column a{color:#C7D2DE !important;}
 .footer-column a:hover,.services-footer-column a:hover{color:var(--sw-white) !important;}
@@ -42,8 +42,8 @@ footer,.footer,.services-footer{
 .contact-card,.info-box{background:var(--sw-tint);color:var(--sw-navy);}
 ::selection{background:var(--sw-gold);color:var(--sw-navy);}
 @media (max-width:768px){
-  .brand-logo,.site-header .brand img,.services-logo img{height:42px !important;max-width:230px;}
-  .footer-logo-img,.services-footer-logo img{width:180px !important;}
+  .brand-logo,.site-header .brand img,.services-logo img{width:300px !important;max-width:88vw !important;height:auto !important;}
+  .footer-logo-img,.services-footer-logo img{width:260px !important;}
 }
 
 /* ===== Readability + palette plates fix (18 Dec 2026) =====
