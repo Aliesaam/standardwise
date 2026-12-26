@@ -24,7 +24,7 @@ html[dir="rtl"] .services-dropdown a{text-align:right !important;}
 html[dir="rtl"] .hero-overlay,html[dir="rtl"] .audit-hero-overlay,
 html[dir="rtl"] .tax-hero-overlay,html[dir="rtl"] .finance-hero-overlay,
 html[dir="rtl"] .services-hero-overlay{
-  background:linear-gradient(270deg,rgba(10,37,64,.96) 0%,rgba(10,37,64,.82) 45%,rgba(10,37,64,.35) 100%) !important;}
+  background:linear-gradient(270deg,rgba(10,37,64,.96) 0%,rgba(10,37,64,.9) 18%,rgba(10,37,64,0) 32%) !important;}
 html[dir="rtl"] .hero-content,html[dir="rtl"] .hero-text,
 html[dir="rtl"] .services-hero-content,html[dir="rtl"] .audit-hero-content,
 html[dir="rtl"] .tax-hero-content,html[dir="rtl"] .finance-hero-content,
