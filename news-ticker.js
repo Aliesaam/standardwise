@@ -43,7 +43,10 @@
         bar.appendChild(viewport);
         document.body.appendChild(bar);
         bar.addEventListener('click',function(e){if(e.target&&e.target.blur)e.target.blur();});
-        window.addEventListener('pageshow',function(){if(document.activeElement&&document.activeElement.blur)document.activeElement.blur();});
+        function restart(){track.style.animation='none';void track.offsetWidth;track.style.animation='';}
+        window.addEventListener('pageshow',function(){if(document.activeElement&&document.activeElement.blur)document.activeElement.blur();restart();});
+        document.addEventListener('visibilitychange',function(){if(!document.hidden)restart();});
+        bar.addEventListener('touchend',function(){setTimeout(restart,50);},{passive:true});
     }
 
     fetch('/api/news?lang=' + (isAr ? 'ar' : 'en'))

@@ -77,3 +77,7 @@ p{text-align:justify !important;text-justify:inter-word;}
 .hero-overlay{background:linear-gradient(270deg,rgba(10,37,64,.96) 0%,rgba(10,37,64,.9) 18%,rgba(10,37,64,0) 32%) !important;}
 
 
+@media (max-width:768px){
+  html[dir="rtl"] .nav-links,html[dir="rtl"] .services-nav-links{flex-direction:row !important;}
+  html[dir="rtl"] p,html[dir="rtl"] li{line-height:1.85 !important;}
+}
