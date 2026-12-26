@@ -75,3 +75,4 @@ html[dir="rtl"] .hero-content,html[dir="rtl"] .services-hero-content,html[dir="r
 html[dir="rtl"] ul,html[dir="rtl"] ol{padding-right:1.2em;padding-left:0;}
 p{text-align:justify !important;text-justify:inter-word;}
 .hero-overlay{background:linear-gradient(270deg,rgba(10,37,64,.96) 0%,rgba(10,37,64,.9) 18%,rgba(10,37,64,0) 32%) !important;}
+img.hero-image{transform:scaleX(-1);}
