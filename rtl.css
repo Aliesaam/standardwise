@@ -64,3 +64,6 @@ html[dir="rtl"] .news-ticker-track{animation-name:sw-ticker-scroll-rtl;}
 html[dir="rtl"] .hero-split .hero-image{right:auto !important;left:0 !important;}
 html[dir="rtl"] .hero-split .hero-content{left:auto !important;right:6% !important;text-align:right;}
 @media (max-width:768px){html[dir="rtl"] .hero-split .hero-content{right:auto !important;}}
+
+/* ar-hero-right: Arabic paragraph on right */
+html[dir="rtl"] .hero-content{left:auto !important;right:6% !important;text-align:right;}
