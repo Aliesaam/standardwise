@@ -4,14 +4,14 @@
 // Sources: Google News RSS search feeds for Egypt + Saudi business/finance.
 const FEEDS = {
     en: [
-        'https://news.google.com/rss/search?q=Egypt+business+OR+economy+OR+finance+OR+tax&hl=en-US&gl=EG&ceid=EG:en',
-        'https://news.google.com/rss/search?q=Saudi+Arabia+business+OR+economy+OR+finance+OR+zakat+OR+tax&hl=en-US&gl=SA&ceid=SA:en',
-        'https://news.google.com/rss/search?q=site:enterpriseam.com&hl=en-US&gl=EG&ceid=EG:en'
+        'https://news.google.com/rss/search?q=Egypt+business+when:3d+OR+economy+OR+finance+OR+tax&hl=en-US&gl=EG&ceid=EG:en',
+        'https://news.google.com/rss/search?q=Saudi+Arabia+business+when:3d+OR+economy+OR+finance+OR+zakat+OR+tax&hl=en-US&gl=SA&ceid=SA:en',
+        'https://news.google.com/rss/search?q=site:enterpriseam.com+when:3d&hl=en-US&gl=EG&ceid=EG:en'
     ],
     ar: [
-        'https://news.google.com/rss/search?q=' + encodeURIComponent('مصر اقتصاد OR أعمال OR ضرائب OR مال') + '&hl=ar&gl=EG&ceid=EG:ar',
-        'https://news.google.com/rss/search?q=' + encodeURIComponent('السعودية اقتصاد OR أعمال OR زكاة OR ضريبة OR مال') + '&hl=ar&gl=SA&ceid=SA:ar',
-        'https://news.google.com/rss/search?q=' + encodeURIComponent('site:enterpriseam.com') + '&hl=ar&gl=EG&ceid=EG:ar'
+        'https://news.google.com/rss/search?q=' + encodeURIComponent('مصر اقتصاد OR أعمال OR ضرائب OR مال when:3d') + '&hl=ar&gl=EG&ceid=EG:ar',
+        'https://news.google.com/rss/search?q=' + encodeURIComponent('السعودية اقتصاد OR أعمال OR زكاة OR ضريبة OR مال when:3d') + '&hl=ar&gl=SA&ceid=SA:ar',
+        'https://news.google.com/rss/search?q=' + encodeURIComponent('site:enterpriseam.com when:3d') + '&hl=ar&gl=EG&ceid=EG:ar'
     ]
 };
 
@@ -82,7 +82,8 @@ export default async function handler(req, res) {
                 merged.push(it);
             }
         }
-        items = merged.slice(0, 12);
+        const cutoff = Date.now() - 3 * 24 * 60 * 60 * 1000;
+        items = merged.filter(it => { const t = Date.parse(it.pubDate); return !isNaN(t) && t >= cutoff; }).slice(0, 12);
     } catch {
         items = [];
     }
