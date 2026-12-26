@@ -239,3 +239,4 @@ body{padding-bottom:38px;}
 .hero-text-slide{display:none;}
 .hero-text-slide.is-active{display:block;animation:heroFade 1.2s ease;}
 @keyframes heroFade{from{opacity:0}to{opacity:1}}
+p{text-align:justify !important;text-justify:inter-word;}

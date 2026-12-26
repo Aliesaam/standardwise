@@ -73,3 +73,4 @@ html[dir="rtl"] body{text-align:right !important;}
 html[dir="rtl"] h1,html[dir="rtl"] h2,html[dir="rtl"] h3,html[dir="rtl"] h4,html[dir="rtl"] p,html[dir="rtl"] li,html[dir="rtl"] label,html[dir="rtl"] .section-tag,html[dir="rtl"] .hero-caption{text-align:right !important;}
 html[dir="rtl"] .hero-content,html[dir="rtl"] .services-hero-content,html[dir="rtl"] .audit-hero-content,html[dir="rtl"] .tax-hero-content,html[dir="rtl"] .finance-hero-content,html[dir="rtl"] .about-hero-content,html[dir="rtl"] .contact-hero-content{left:auto !important;right:6% !important;text-align:right !important;}
 html[dir="rtl"] ul,html[dir="rtl"] ol{padding-right:1.2em;padding-left:0;}
+p{text-align:justify !important;text-justify:inter-word;}
