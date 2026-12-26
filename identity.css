@@ -235,3 +235,7 @@ body{padding-bottom:38px;}
   .hero-split .hero-content{position:relative !important;left:auto !important;top:auto !important;transform:none !important;width:auto !important;padding:36px 24px 28px !important;}
   .hero-split .hero-image{position:relative !important;right:auto !important;width:100% !important;height:260px !important;}
 }
+
+.hero-text-slide{display:none;}
+.hero-text-slide.is-active{display:block;animation:heroFade 1.2s ease;}
+@keyframes heroFade{from{opacity:0}to{opacity:1}}
