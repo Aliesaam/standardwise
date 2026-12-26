@@ -41,7 +41,7 @@
         }
         viewport.appendChild(track);
         bar.appendChild(viewport);
-        document.body.insertBefore(bar, document.body.firstChild);
+        document.body.appendChild(bar);
     }
 
     fetch('/api/news?lang=' + (isAr ? 'ar' : 'en'))

@@ -18,7 +18,7 @@ html[dir="rtl"] .footer-logo-img,html[dir="rtl"] .services-footer-logo img{
   width:300px !important;max-width:100% !important;height:auto !important;}
 /* Nav / dropdown */
 html[dir="rtl"] .nav-links,html[dir="rtl"] .services-nav-links{direction:rtl;}
-html[dir="rtl"] .services-dropdown{left:auto !important;right:0 !important;text-align:right !important;}
+html[dir="rtl"] .services-dropdown{left:auto !important;right:50% !important;transform:translateX(50%) !important;text-align:right !important;}
 html[dir="rtl"] .services-dropdown a{text-align:right !important;}
 /* Hero overlays: dark side follows text (right in RTL) */
 html[dir="rtl"] .hero-overlay,html[dir="rtl"] .audit-hero-overlay,
