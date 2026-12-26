@@ -1,0 +1,56 @@
+/* StandardWise Arabic (RTL) layer — loaded only on ar/*.html after identity.css.
+   Corporate identity: Noto Kufi Arabic, never letter-space Arabic. */
+html[dir="rtl"] body,
+html[dir="rtl"] h1,html[dir="rtl"] h2,html[dir="rtl"] h3,html[dir="rtl"] h4,
+html[dir="rtl"] p,html[dir="rtl"] li,html[dir="rtl"] a,html[dir="rtl"] span,
+html[dir="rtl"] div,html[dir="rtl"] input,html[dir="rtl"] select,
+html[dir="rtl"] textarea,html[dir="rtl"] button,html[dir="rtl"] label{
+  font-family:'Noto Kufi Arabic','Montserrat',Arial,sans-serif !important;
+  letter-spacing:0 !important;
+}
+html[dir="rtl"] body{line-height:1.8;}
+html[dir="rtl"] p,html[dir="rtl"] li{line-height:1.85 !important;}
+html[dir="rtl"] h1,html[dir="rtl"] h2,html[dir="rtl"] h3{line-height:1.5 !important;}
+/* Bilingual lockup is wide: cap by width, keep legible */
+html[dir="rtl"] .brand-logo,html[dir="rtl"] .services-logo img{
+  height:auto !important;width:340px !important;max-width:42vw !important;}
+html[dir="rtl"] .footer-logo-img,html[dir="rtl"] .services-footer-logo img{
+  width:300px !important;max-width:100% !important;height:auto !important;}
+/* Nav / dropdown */
+html[dir="rtl"] .nav-links,html[dir="rtl"] .services-nav-links{direction:rtl;}
+html[dir="rtl"] .services-dropdown{left:auto !important;right:0 !important;text-align:right !important;}
+html[dir="rtl"] .services-dropdown a{text-align:right !important;}
+/* Hero overlays: dark side follows text (right in RTL) */
+html[dir="rtl"] .hero-overlay,html[dir="rtl"] .audit-hero-overlay,
+html[dir="rtl"] .tax-hero-overlay,html[dir="rtl"] .finance-hero-overlay,
+html[dir="rtl"] .services-hero-overlay{
+  background:linear-gradient(270deg,rgba(10,37,64,.96) 0%,rgba(10,37,64,.82) 45%,rgba(10,37,64,.35) 100%) !important;}
+html[dir="rtl"] .hero-content,html[dir="rtl"] .hero-text,
+html[dir="rtl"] .services-hero-content,html[dir="rtl"] .audit-hero-content,
+html[dir="rtl"] .tax-hero-content,html[dir="rtl"] .finance-hero-content,
+html[dir="rtl"] .consultation-intro{text-align:right !important;}
+/* Lists / footer */
+html[dir="rtl"] .footer-column ul,html[dir="rtl"] .services-footer-column ul{
+  padding-right:0 !important;padding-left:0 !important;list-style:none;}
+html[dir="rtl"] .footer-column,html[dir="rtl"] .services-footer-column{text-align:right;}
+/* Forms */
+html[dir="rtl"] input,html[dir="rtl"] select,html[dir="rtl"] textarea{text-align:right;}
+html[dir="rtl"] input[type="email"],html[dir="rtl"] input[type="tel"]{direction:ltr;text-align:left;}
+html[dir="rtl"] input[type="email"]::placeholder,html[dir="rtl"] input[type="tel"]::placeholder{text-align:right;}
+html[dir="rtl"] select{direction:rtl;}
+/* Latin contact details stay LTR inside RTL text */
+html[dir="rtl"] .phone-number,html[dir="rtl"] .email-address,
+html[dir="rtl"] .mini-contact a{direction:ltr;unicode-bidi:embed;}
+/* WhatsApp float to the left in RTL */
+html[dir="rtl"] .whatsapp-float{right:auto !important;left:22px !important;}
+@media (max-width:768px){
+  html[dir="rtl"] .brand-logo,html[dir="rtl"] .services-logo img{
+    width:300px !important;max-width:88vw !important;height:auto !important;}
+  html[dir="rtl"] .footer-logo-img,html[dir="rtl"] .services-footer-logo img{width:260px !important;}
+  html[dir="rtl"] .hero-text{left:auto !important;right:6% !important;}
+  html[dir="rtl"] .nav-links,html[dir="rtl"] .services-nav-links{flex-wrap:wrap !important;white-space:normal !important;}
+}
+/* Honeypot: left:-9999px inline creates huge RTL scroll width */
+html[dir="rtl"] input[name="website"]{left:auto !important;right:-9999px !important;}
+html[dir="rtl"] body{overflow-x:hidden;}
+html[dir="rtl"] .email-address{white-space:nowrap;font-size:14px !important;}

@@ -176,3 +176,12 @@ main p,main li{font-size:16px;line-height:1.65;}
   .nav-links,.services-nav-links{gap:2px 14px !important;}
 }
 @media (max-width:768px){.nav-links,.services-nav-links{flex-wrap:nowrap !important;white-space:nowrap;}}
+
+/* Language toggle (EN <-> عربي), 24 Dec 2026 */
+.lang-toggle{border:1px solid var(--sw-gold);border-radius:999px;padding:3px 14px !important;
+  color:var(--sw-gold-light) !important;font-weight:700;white-space:nowrap;}
+.lang-toggle:hover{background:var(--sw-gold);color:var(--sw-navy) !important;}
+@media (max-width:768px){
+  /* Language toggle added: nav wraps instead of clipping */
+  .nav-links,.services-nav-links{flex-wrap:wrap !important;white-space:normal !important;justify-content:center;}
+}
