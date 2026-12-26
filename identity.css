@@ -198,8 +198,7 @@ main p,main li{font-size:16px;line-height:1.65;}
   mask-image:linear-gradient(90deg,transparent,#000 24px,#000 calc(100% - 24px),transparent);}
 .news-ticker-track{display:inline-flex;align-items:center;white-space:nowrap;
   animation:sw-ticker-scroll 90s linear infinite;will-change:transform;}
-.news-ticker:hover .news-ticker-track,
-.news-ticker:focus-within .news-ticker-track{animation-play-state:paused;}
+.news-ticker:hover .news-ticker-track{animation-play-state:paused;}
 .news-ticker-item{color:var(--sw-white) !important;text-decoration:none;
   padding:0 10px;font-weight:500;}
 .news-ticker-item:hover{color:var(--sw-gold-light) !important;text-decoration:underline;}

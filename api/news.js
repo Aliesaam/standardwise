@@ -5,11 +5,13 @@
 const FEEDS = {
     en: [
         'https://news.google.com/rss/search?q=Egypt+business+OR+economy+OR+finance+OR+tax&hl=en-US&gl=EG&ceid=EG:en',
-        'https://news.google.com/rss/search?q=Saudi+Arabia+business+OR+economy+OR+finance+OR+zakat+OR+tax&hl=en-US&gl=SA&ceid=SA:en'
+        'https://news.google.com/rss/search?q=Saudi+Arabia+business+OR+economy+OR+finance+OR+zakat+OR+tax&hl=en-US&gl=SA&ceid=SA:en',
+        'https://news.google.com/rss/search?q=site:enterpriseam.com&hl=en-US&gl=EG&ceid=EG:en'
     ],
     ar: [
         'https://news.google.com/rss/search?q=' + encodeURIComponent('مصر اقتصاد OR أعمال OR ضرائب OR مال') + '&hl=ar&gl=EG&ceid=EG:ar',
-        'https://news.google.com/rss/search?q=' + encodeURIComponent('السعودية اقتصاد OR أعمال OR زكاة OR ضريبة OR مال') + '&hl=ar&gl=SA&ceid=SA:ar'
+        'https://news.google.com/rss/search?q=' + encodeURIComponent('السعودية اقتصاد OR أعمال OR زكاة OR ضريبة OR مال') + '&hl=ar&gl=SA&ceid=SA:ar',
+        'https://news.google.com/rss/search?q=' + encodeURIComponent('site:enterpriseam.com') + '&hl=ar&gl=EG&ceid=EG:ar'
     ]
 };
 

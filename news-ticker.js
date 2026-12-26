@@ -42,6 +42,8 @@
         viewport.appendChild(track);
         bar.appendChild(viewport);
         document.body.appendChild(bar);
+        bar.addEventListener('click',function(e){if(e.target&&e.target.blur)e.target.blur();});
+        window.addEventListener('pageshow',function(){if(document.activeElement&&document.activeElement.blur)document.activeElement.blur();});
     }
 
     fetch('/api/news?lang=' + (isAr ? 'ar' : 'en'))
