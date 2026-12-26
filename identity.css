@@ -239,4 +239,4 @@ body{padding-bottom:38px;}
 .hero-text-slide.is-active{display:block;animation:heroFade 1.2s ease;}
 @keyframes heroFade{from{opacity:0}to{opacity:1}}
 p{text-align:justify !important;text-justify:inter-word;}
-.hero-overlay{background:linear-gradient(90deg,rgba(10,37,64,.96) 0%,rgba(10,37,64,.88) 24%,rgba(10,37,64,0) 38%) !important;}
+.hero-overlay{background:linear-gradient(90deg,rgba(10,37,64,.96) 0%,rgba(10,37,64,.9) 21%,rgba(10,37,64,0) 31%) !important;}
