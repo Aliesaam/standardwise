@@ -54,3 +54,9 @@ html[dir="rtl"] .whatsapp-float{right:auto !important;left:22px !important;}
 html[dir="rtl"] input[name="website"]{left:auto !important;right:-9999px !important;}
 html[dir="rtl"] body{overflow-x:hidden;}
 html[dir="rtl"] .email-address{white-space:nowrap;font-size:14px !important;}
+
+/* News ticker RTL: label on the right, headlines scroll right-to-left */
+html[dir="rtl"] .news-ticker{direction:rtl;}
+html[dir="rtl"] .news-ticker-label{letter-spacing:0;}
+html[dir="rtl"] .news-ticker-track{animation-name:sw-ticker-scroll-rtl;}
+@keyframes sw-ticker-scroll-rtl{from{transform:translateX(0)}to{transform:translateX(50%)}}
