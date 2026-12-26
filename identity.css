@@ -224,3 +224,14 @@ body{padding-bottom:38px;}
 .hero-slide{opacity:0;transition:opacity 1.4s ease;object-fit:cover;}
 .hero-slide.is-active{opacity:1;}
 .hero-caption{color:var(--sw-gold-light,#D8C08D) !important;font-weight:600;letter-spacing:.01em;margin:0 0 22px;}
+
+/* Split hero: words beside photo, both towers fully visible */
+.hero-split{background:var(--sw-navy);}
+.hero-split .hero-image{left:auto !important;right:0 !important;width:54% !important;height:100% !important;object-fit:cover;object-position:center;}
+.hero-split .hero-overlay{display:none !important;}
+.hero-split .hero-content{left:6% !important;width:40% !important;max-width:520px !important;}
+@media (max-width:768px){
+  .hero-split{height:auto !important;flex-direction:column;}
+  .hero-split .hero-content{position:relative !important;left:auto !important;top:auto !important;transform:none !important;width:auto !important;padding:36px 24px 28px !important;}
+  .hero-split .hero-image{position:relative !important;right:auto !important;width:100% !important;height:260px !important;}
+}

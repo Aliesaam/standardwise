@@ -60,3 +60,7 @@ html[dir="rtl"] .news-ticker{direction:rtl;}
 html[dir="rtl"] .news-ticker-label{letter-spacing:0;}
 html[dir="rtl"] .news-ticker-track{animation-name:sw-ticker-scroll-rtl;}
 @keyframes sw-ticker-scroll-rtl{from{transform:translateX(0)}to{transform:translateX(50%)}}
+
+html[dir="rtl"] .hero-split .hero-image{right:auto !important;left:0 !important;}
+html[dir="rtl"] .hero-split .hero-content{left:auto !important;right:6% !important;text-align:right;}
+@media (max-width:768px){html[dir="rtl"] .hero-split .hero-content{right:auto !important;}}
