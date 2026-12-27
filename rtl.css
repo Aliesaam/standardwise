@@ -81,3 +81,10 @@ p{text-align:justify !important;text-justify:inter-word;}
   html[dir="rtl"] .nav-links,html[dir="rtl"] .services-nav-links{flex-direction:row !important;}
   html[dir="rtl"] p,html[dir="rtl"] li{line-height:1.85 !important;}
 }
+@media (max-width:768px){
+  html[dir="rtl"] .nav-links.menu-open,html[dir="rtl"] .services-nav-links.menu-open{flex-direction:column !important;align-items:stretch !important;}
+  html[dir="rtl"] .nav-links.menu-open a{text-align:right !important;}
+}
+@media (max-width:768px){
+  html[dir="rtl"] .hero-content,html[dir="rtl"] .hero-content h1,html[dir="rtl"] .hero-content p{text-align:center !important;}
+}

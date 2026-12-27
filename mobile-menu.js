@@ -14,6 +14,14 @@
     btn.classList.toggle('open',open);
     btn.setAttribute('aria-expanded',open?'true':'false');
   });
+  var dropdown=nav.querySelector('.services-dropdown');
+  if(dropdown){
+    var back=document.createElement('button');
+    back.type='button'; back.className='services-back';
+    back.textContent=ar?'‹ رجوع':'‹ Back';
+    back.addEventListener('click',function(){nav.classList.remove('services-open');});
+    dropdown.insertBefore(back,dropdown.firstChild);
+  }
   var trigger=nav.querySelector('.services-trigger');
   if(trigger){
     trigger.addEventListener('click',function(e){
