@@ -14,9 +14,19 @@
     btn.classList.toggle('open',open);
     btn.setAttribute('aria-expanded',open?'true':'false');
   });
+  var trigger=nav.querySelector('.services-trigger');
+  if(trigger){
+    trigger.addEventListener('click',function(e){
+      if(window.innerWidth<=768){
+        e.preventDefault();
+        nav.classList.toggle('services-open');
+      }
+    });
+  }
   nav.addEventListener('click',function(e){
-    if(e.target.closest('a') && !e.target.closest('.services-trigger')){
-      nav.classList.remove('menu-open'); btn.classList.remove('open');
+    var a=e.target.closest('a');
+    if(a && !a.classList.contains('services-trigger')){
+      nav.classList.remove('menu-open','services-open'); btn.classList.remove('open');
     }
   });
 })();
