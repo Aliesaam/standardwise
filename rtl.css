@@ -88,3 +88,11 @@ p{text-align:justify !important;text-justify:inter-word;}
 @media (max-width:768px){
   html[dir="rtl"] .hero-content,html[dir="rtl"] .hero-content h1,html[dir="rtl"] .hero-content p{text-align:center !important;}
 }
+@media (max-width:768px){
+  html[dir="rtl"] .hero-content,html[dir="rtl"] .hero-content h1,html[dir="rtl"] .hero-content p{text-align:right !important;}
+  html[dir="rtl"] .hero-content p{margin-right:0 !important;margin-left:auto !important;}
+}
+@media (max-width:768px){
+  html[dir="rtl"] .hero-content{width:100% !important;max-width:100% !important;padding:0 24px !important;box-sizing:border-box !important;margin:0 !important;}
+  html[dir="rtl"] .hero-content h1,html[dir="rtl"] .hero-content p{text-align:right !important;width:100% !important;}
+}
