@@ -285,3 +285,35 @@ p{text-align:justify !important;text-justify:inter-word;}
   input,textarea,select{font-size:16px !important;padding:13px !important;width:100% !important;box-sizing:border-box;}
   footer{padding-bottom:70px !important;}
 }
+
+/* Mobile hamburger menu EN left / AR right */
+.menu-toggle{display:none;}
+@media (max-width:768px){
+  .navbar,.services-navbar{padding:10px 16px !important;}
+  .nav-container,.services-nav-container{flex-direction:row !important;align-items:center !important;justify-content:center !important;position:relative !important;gap:0 !important;}
+  .logo img,.services-logo img{width:300px !important;max-width:76vw !important;height:auto !important;}
+  .menu-toggle{display:flex !important;flex-direction:column;justify-content:center;gap:5px;width:46px;height:46px;padding:11px;background:transparent;border:1px solid var(--sw-gold);border-radius:10px;cursor:pointer;position:absolute;inset-inline-start:0;top:50%;transform:translateY(-50%);z-index:1002;}
+  .menu-toggle span{display:block;height:2.5px;background:#fff;border-radius:2px;transition:.25s;}
+  .menu-toggle.open span:nth-child(1){transform:translateY(7.5px) rotate(45deg);}
+  .menu-toggle.open span:nth-child(2){opacity:0;}
+  .menu-toggle.open span:nth-child(3){transform:translateY(-7.5px) rotate(-45deg);}
+  .nav-links,.services-nav-links{display:none !important;}
+  .nav-links.menu-open,.services-nav-links.menu-open{display:flex !important;flex-direction:column !important;align-items:stretch !important;position:absolute !important;top:100%;inset-inline:0;width:100%;background:var(--sw-navy);padding:10px 20px 18px !important;gap:0 !important;box-shadow:0 14px 24px rgba(0,0,0,.35);z-index:1001;box-sizing:border-box;}
+  .nav-links.menu-open a,.services-nav-links.menu-open a{font-size:17px !important;padding:13px 4px !important;border-bottom:1px solid rgba(255,255,255,.12);white-space:normal !important;text-align:start;}
+  .nav-links.menu-open .lang-toggle,.services-nav-links.menu-open .lang-toggle{order:99;flex:none;max-width:none;margin:14px 0 0;text-align:center;border:1px solid var(--sw-gold);border-radius:999px;}
+  .nav-links.menu-open .services-dropdown,.services-nav-links.menu-open .services-dropdown{position:static !important;display:block !important;background:transparent !important;box-shadow:none !important;padding:0 0 0 14px !important;}
+  html[dir="rtl"] .nav-links.menu-open .services-dropdown{padding:0 14px 0 0 !important;}
+  .nav-links.menu-open .services-dropdown a{font-size:15px !important;color:#D8C08D !important;}
+  .nav-separator{display:none !important;}
+}
+
+/* Mobile vertical hero photos behind text */
+@media (max-width:768px){
+  .hero{position:relative !important;overflow:hidden !important;padding:56px 0 64px !important;min-height:620px !important;display:flex !important;align-items:flex-start !important;}
+  .hero .hero-slide{position:absolute !important;inset:0 !important;width:100% !important;height:100% !important;aspect-ratio:auto !important;object-fit:cover !important;object-position:center bottom !important;margin:0 !important;z-index:0 !important;}
+  .hero .hero-slide:nth-of-type(1){content:url('cairo-riyadh-mobile.jpg');}
+  .hero .hero-slide:nth-of-type(2){content:url('egypt-landmarks-mobile.jpg');}
+  .hero .hero-slide:nth-of-type(3){content:url('saudi-landmarks-mobile.jpg');}
+  .hero::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,37,64,.92) 0%,rgba(10,37,64,.72) 38%,rgba(10,37,64,.18) 68%,rgba(10,37,64,.35) 100%);z-index:1;pointer-events:none;}
+  .hero-content{position:relative !important;z-index:2 !important;}
+}

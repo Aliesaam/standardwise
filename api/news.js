@@ -39,6 +39,8 @@ function parseFeed(xml) {
         const source = tag(block, 'source');
         const pubDate = tag(block, 'pubDate');
         if (!title || !/^https?:\/\//i.test(link)) continue;
+        // Exclude Youm7 (اليوم السابع) at Ayman's request, 27 Dec 2026.
+        if (/youm7|اليوم السابع/i.test(source + ' ' + title + ' ' + link)) continue;
         // Google News titles end with " - Source"; strip it, we show source separately.
         if (source && title.endsWith(' - ' + source)) title = title.slice(0, -(source.length + 3)).trim();
         items.push({ title, link, source, pubDate });
