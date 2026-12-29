@@ -3,7 +3,7 @@
    If anything fails or there are no items, no bar is shown. */
 (function () {
     var isAr = (document.documentElement.lang || '').toLowerCase().indexOf('ar') === 0;
-    var label = isAr ? 'أخبار الأعمال — مصر والسعودية' : 'Egypt & Saudi Business News';
+    var label = isAr ? 'أخبار الأعمال' : 'Business News';
 
     function build(items) {
         var bar = document.createElement('div');
